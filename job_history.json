@@ -1,6 +1,26 @@
 {
   "data": [
     {
+      "company": "Booz Allen",
+      "title": "Data Scientist Junior \ud83c\udf93",
+      "location": "Quantico, VAStafford, VA",
+      "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Stafford-VA/Data-Scientist--Junior_R0249560?utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-02T13:26:37.015709",
+      "category": "data"
+    },
+    {
+      "company": "Resultant",
+      "title": "Junior Data Engineer - Databricks",
+      "location": "Indianapolis, IN",
+      "url": "https://jobs.smartrecruiters.com/Resultant/744000164646320?utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-02T13:26:37.015709",
+      "category": "data"
+    },
+    {
       "company": "Fifth Third Bank",
       "title": "Data Scientist New Grad - Decision Sciences Group",
       "location": "Cincinnati, OH",
@@ -94,6 +114,86 @@
     }
   ],
   "software": [
+    {
+      "company": "Verkada",
+      "title": "Embedded Software Engineer New Grad",
+      "location": "San Mateo, CA",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5298961007?utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-02T13:26:37.015709",
+      "category": "software"
+    },
+    {
+      "company": "Simpson Strong-Tie",
+      "title": "Associate Equipment Software Engineer New Grad",
+      "location": "Fulton, MO",
+      "url": "https://strongtie.wd1.myworkdayjobs.com/en-US/External/job/US---Fulton-MO-3100-Site-1/Equipment-Software-Engineer_R8127?utm_source=Simplify&ref=Simplify",
+      "date_posted": "1mo",
+      "days_ago": 30,
+      "first_seen": "2026-12-02T13:26:37.015709",
+      "category": "software"
+    },
+    {
+      "company": "Rivet Industries",
+      "title": "Software Engineer New Grad - XR Team",
+      "location": "Bellevue, WA",
+      "url": "https://jobs.ashbyhq.com/rivet/e596c753-ddba-473e-8109-3fd4f02750df/application?embed=true&utm_source=Simplify&ref=Simplify",
+      "date_posted": "3d",
+      "days_ago": 3,
+      "first_seen": "2026-12-02T13:26:37.015709",
+      "category": "software"
+    },
+    {
+      "company": "Intuitive Research and Technology Corporation",
+      "title": "Entry Level Software Engineer",
+      "location": "Huntsville, AL",
+      "url": "https://intuitive.wd1.myworkdayjobs.com/irtc_careers/job/Huntsville-AL/Entry-Level-Software-Engineer_2627-168?utm_source=Simplify&ref=Simplify",
+      "date_posted": "1d",
+      "days_ago": 1,
+      "first_seen": "2026-12-02T13:26:37.015709",
+      "category": "software"
+    },
+    {
+      "company": "Scout AI",
+      "title": "Software Engineer New Grad - Agent Harnessing",
+      "location": "Sunnyvale, CA",
+      "url": "https://jobs.ashbyhq.com/scout-ai/1646dcb9-ed6d-468f-a2a6-c088fe92e48e/application?embed=true&utm_source=Simplify&ref=Simplify",
+      "date_posted": "1d",
+      "days_ago": 1,
+      "first_seen": "2026-12-02T13:26:37.015709",
+      "category": "software"
+    },
+    {
+      "company": "Sparksoft",
+      "title": "Junior Software Engineer",
+      "location": "Columbia, MD",
+      "url": "https://job-boards.greenhouse.io/sparksoftcorporation/jobs/5310840007?utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-02T13:26:37.015709",
+      "category": "software"
+    },
+    {
+      "company": "Intuit",
+      "title": "Software Engineer 1 Mobile Developer - Native iOS",
+      "location": "Toronto, ON, Canada",
+      "url": "https://jobs.intuit.com/job/toronto/swe-1-mobile-developer-native-ios/27595/104048618704?utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-02T13:26:37.015709",
+      "category": "software"
+    },
+    {
+      "company": "Affirm",
+      "title": "Software Engineer 1 - Fullstack - Disputes Platform",
+      "location": "Remote in USA",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8221921003?utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-02T13:26:37.015709",
+      "category": "software"
+    },
     {
       "company": "RTX",
       "title": "Software Engineer 1",
