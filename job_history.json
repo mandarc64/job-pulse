@@ -1,6 +1,26 @@
 {
   "data": [
     {
+      "company": "\u21b3",
+      "title": "Early Career Analyst - Real Estate - Data Science",
+      "location": "Dallas, TX",
+      "url": "https://invesco.wd1.myworkdayjobs.com/IVZearlycareers/job/Dallas-Texas/Early-Career-Analyst---Real-Estate--Data-Science-_R-15938-1?utm_source=Simplify&ref=Simplify",
+      "date_posted": "1d",
+      "days_ago": 1,
+      "first_seen": "2026-12-05T22:32:50.038001",
+      "category": "data"
+    },
+    {
+      "company": "Invesco",
+      "title": "Early Career Analyst - Real Estate - Data Science",
+      "location": "Dallas, TX",
+      "url": "https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/Dallas-Texas/Early-Career-Analyst---Real-Estate--Data-Science-_R-15938-2?utm_source=Simplify&ref=Simplify",
+      "date_posted": "1d",
+      "days_ago": 1,
+      "first_seen": "2026-12-05T22:32:50.038001",
+      "category": "data"
+    },
+    {
       "company": "Loblaw Companies",
       "title": "Data Engineer 1",
       "location": "Brampton, ON, Canada",
@@ -144,6 +164,26 @@
     }
   ],
   "software": [
+    {
+      "company": "Sopra Steria I2S",
+      "title": "New Grad Position",
+      "location": "Bundesweit, DE",
+      "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000165036683-cloud-architect-m-w-d-?oga=true",
+      "date_posted": "2d",
+      "days_ago": 2,
+      "first_seen": "2026-12-05T22:32:50.038001",
+      "category": "software"
+    },
+    {
+      "company": "Sopra Steria I2S",
+      "title": "New Grad Position",
+      "location": "Bundesweit, DE",
+      "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000165039387-graduate-program-cloud-computing?oga=true",
+      "date_posted": "2d",
+      "days_ago": 2,
+      "first_seen": "2026-12-05T22:32:50.038001",
+      "category": "software"
+    },
     {
       "company": "\u21b3",
       "title": "C++ Software Engineer New Grad - Chip Design Tools",
@@ -542,26 +582,6 @@
       "date_posted": "0d",
       "days_ago": 0,
       "first_seen": "2026-11-25T00:16:19.290847",
-      "category": "software"
-    },
-    {
-      "company": "Shield AI",
-      "title": "Software Engineer 1 - Hardware Test",
-      "location": "Seattle, WA",
-      "url": "https://jobs.ashbyhq.com/shield/f4f24ca8-3345-4078-bdfb-f4da4dbd30cc/application?embed=true&utm_source=Simplify&ref=Simplify",
-      "date_posted": "3mo",
-      "days_ago": 90,
-      "first_seen": "2026-11-24T02:42:22.489218",
-      "category": "software"
-    },
-    {
-      "company": "WebAI",
-      "title": "Junior Software Developer",
-      "location": "Austin, TX",
-      "url": "https://jobs.ashbyhq.com/webai/571ff25a-c3ad-44f5-8f35-f4a7944899df/application?embed=true&utm_source=Simplify&ref=Simplify",
-      "date_posted": "1d",
-      "days_ago": 1,
-      "first_seen": "2026-11-24T02:42:22.489218",
       "category": "software"
     }
   ]
