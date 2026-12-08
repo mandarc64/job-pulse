@@ -2,6 +2,36 @@
   "data": [
     {
       "company": "\u21b3",
+      "title": "Data Analyst New Grad",
+      "location": "Chicago, IL",
+      "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/Data-Analyst--New-or-Recent-Graduate-Opportunity--Immediate-Start-Date_R260033083?utm_source=Simplify&ref=Simplify",
+      "date_posted": "1d",
+      "days_ago": 1,
+      "first_seen": "2026-12-08T04:44:55.385665",
+      "category": "data"
+    },
+    {
+      "company": "Bank of Montreal",
+      "title": "Data Analyst New Grad",
+      "location": "Chicago, IL",
+      "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Chicago-IL-USA/Data-Analyst--New-or-Recent-Graduate-Opportunity--Immediate-Start-Date_R260033083-1?utm_source=Simplify&ref=Simplify",
+      "date_posted": "1d",
+      "days_ago": 1,
+      "first_seen": "2026-12-08T04:44:55.385665",
+      "category": "data"
+    },
+    {
+      "company": "Armstrong World Industries",
+      "title": "Junior Data Analyst",
+      "location": "Lancaster, PA",
+      "url": "https://jobs.armstrong.com/job/Lancaster-Junior-Data-Analyst-Job-PA-17603/1456600300/?ats=successfactors&utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-08T04:44:55.385665",
+      "category": "data"
+    },
+    {
+      "company": "\u21b3",
       "title": "Early Career Analyst - Real Estate - Data Science",
       "location": "Dallas, TX",
       "url": "https://invesco.wd1.myworkdayjobs.com/IVZearlycareers/job/Dallas-Texas/Early-Career-Analyst---Real-Estate--Data-Science-_R-15938-1?utm_source=Simplify&ref=Simplify",
@@ -133,6 +163,16 @@
   ],
   "ai_ml": [
     {
+      "company": "Machina Cognita Technologies",
+      "title": "Junior Machine Learning Engineer",
+      "location": "Carlsbad, CA",
+      "url": "https://jobs.ashbyhq.com/machinacognita/d1eb1bee-f888-4af2-8933-e4425ee6556d/application?embed=true&utm_source=Simplify&ref=Simplify",
+      "date_posted": "1d",
+      "days_ago": 1,
+      "first_seen": "2026-12-08T04:44:55.385665",
+      "category": "ai_ml"
+    },
+    {
       "company": "\ud83d\udd25 Adobe",
       "title": "Machine Learning Engineer New Grad \ud83c\udf93",
       "location": "San Jose, CA",
@@ -151,19 +191,119 @@
       "days_ago": 1,
       "first_seen": "2026-12-01T06:20:59.808958",
       "category": "ai_ml"
-    },
-    {
-      "company": "Scout AI",
-      "title": "AI Engineer New Grad - AI/ML and Agent Harnessing",
-      "location": "Sunnyvale, CA",
-      "url": "https://jobs.ashbyhq.com/scout-ai/ad3dd69f-f568-4a7c-abbf-280424bc63ed/application?embed=true&utm_source=Simplify&ref=Simplify",
-      "date_posted": "0d",
-      "days_ago": 0,
-      "first_seen": "2026-11-27T00:13:54.442741",
-      "category": "ai_ml"
     }
   ],
   "software": [
+    {
+      "company": "Sopra Steria I2S",
+      "title": "New Grad Position",
+      "location": "Bundesweit, DE",
+      "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000165689199-junior-consultant-data-science-ai-m-w-d-?oga=true",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-08T04:44:55.385665",
+      "category": "software"
+    },
+    {
+      "company": "WOOD Consulting Services",
+      "title": "Software Engineer 0",
+      "location": "Fort Meade, MD",
+      "url": "https://jobs-woodcons.icims.com/jobs/15092/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify",
+      "date_posted": "4d",
+      "days_ago": 4,
+      "first_seen": "2026-12-08T04:44:55.385665",
+      "category": "software"
+    },
+    {
+      "company": "CACI",
+      "title": "Early Career Spacecraft Data Services Web Software Developer",
+      "location": "Houston, TX",
+      "url": "https://caci.wd1.myworkdayjobs.com/external/job/Houston-TX-US/Early-Career-NASA-Spacecraft-Data-Services-Web-Software-Developer_335816?utm_source=Simplify&ref=Simplify",
+      "date_posted": "1d",
+      "days_ago": 1,
+      "first_seen": "2026-12-08T04:44:55.385665",
+      "category": "software"
+    },
+    {
+      "company": "Everfox",
+      "title": "Software Engineer 1",
+      "location": "Richardson, TX",
+      "url": "https://evergreenix.wd1.myworkdayjobs.com/external-careers2/job/USA_TX_Richardson/Software-Engineer-I_JR500763?utm_source=Simplify&ref=Simplify",
+      "date_posted": "1d",
+      "days_ago": 1,
+      "first_seen": "2026-12-08T04:44:55.385665",
+      "category": "software"
+    },
+    {
+      "company": "\u21b3",
+      "title": "Junior Software Engineer",
+      "location": "Lafayette, IN",
+      "url": "https://jobs.ashbyhq.com/machinacognita/cc6c1d20-11a1-4142-b8c2-1b513b7119e6/application?embed=true&utm_source=Simplify&ref=Simplify",
+      "date_posted": "1d",
+      "days_ago": 1,
+      "first_seen": "2026-12-08T04:44:55.385665",
+      "category": "software"
+    },
+    {
+      "company": "\u21b3",
+      "title": "Junior Software Engineer",
+      "location": "Northern Virginia, VA",
+      "url": "https://jobs.ashbyhq.com/machinacognita/b4cce243-31a6-425e-9bda-abe650630e24/application?embed=true&utm_source=Simplify&ref=Simplify",
+      "date_posted": "1d",
+      "days_ago": 1,
+      "first_seen": "2026-12-08T04:44:55.385665",
+      "category": "software"
+    },
+    {
+      "company": "Machina Cognita Technologies",
+      "title": "Junior Software Engineer",
+      "location": "Carlsbad, CA",
+      "url": "https://jobs.ashbyhq.com/machinacognita/f34f48b7-9890-4426-878f-5ee92e8dc119/application?embed=true&utm_source=Simplify&ref=Simplify",
+      "date_posted": "1d",
+      "days_ago": 1,
+      "first_seen": "2026-12-08T04:44:55.385665",
+      "category": "software"
+    },
+    {
+      "company": "Northmarq",
+      "title": "Junior Full Stack Engineer",
+      "location": "Bloomington, MN",
+      "url": "https://job-boards.greenhouse.io/northmarq/jobs/5504138008?utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-08T04:44:55.385665",
+      "category": "software"
+    },
+    {
+      "company": "Built Technologies",
+      "title": "Software Engineer 1 - Internal Tooling",
+      "location": "Nashville, TN",
+      "url": "https://job-boards.greenhouse.io/getbuilt/jobs/4761399005?utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-08T04:44:55.385665",
+      "category": "software"
+    },
+    {
+      "company": "Affirm",
+      "title": "Software Engineer 1 - Backend - Edge Traffic",
+      "location": "Remote in Canada",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8208526003?utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-08T04:44:55.385665",
+      "category": "software"
+    },
+    {
+      "company": "Grant PUD",
+      "title": "Software Developer Engineer 1",
+      "location": "Ephrata, WA",
+      "url": "https://recruiting2.ultipro.com/PUB1006PUBL/JobBoard/ab2dad24-7911-4792-a444-fc8e7f128834/OpportunityDetail?opportunityId=862c32fa-32ef-4785-b454-0bd70a996338&utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-08T04:44:55.385665",
+      "category": "software"
+    },
     {
       "company": "Sopra Steria I2S",
       "title": "New Grad Position",
@@ -532,16 +672,6 @@
       "date_posted": "0d",
       "days_ago": 0,
       "first_seen": "2026-11-28T22:19:33.190180",
-      "category": "software"
-    },
-    {
-      "company": "Scout AI",
-      "title": "Software Engineer New Grad - Core Systems",
-      "location": "Sunnyvale, CA",
-      "url": "https://jobs.ashbyhq.com/scout-ai/7da1991b-f264-4465-8747-8cc5421a9897/application?embed=true&utm_source=Simplify&ref=Simplify",
-      "date_posted": "0d",
-      "days_ago": 0,
-      "first_seen": "2026-11-27T00:13:54.442741",
       "category": "software"
     }
   ]
