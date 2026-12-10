@@ -1,6 +1,26 @@
 {
   "data": [
     {
+      "company": "AAA Club Alliance",
+      "title": "Entry Level Data Scientist",
+      "location": "Costa Mesa, CA",
+      "url": "https://ace.wd5.myworkdayjobs.com/careers/job/Costa-Mesa-CA/Entry-Level-Data-Scientist_JR202640731?utm_source=Simplify&ref=Simplify",
+      "date_posted": "1d",
+      "days_ago": 1,
+      "first_seen": "2026-12-10T06:01:19.345523",
+      "category": "data"
+    },
+    {
+      "company": "Tandem Diabetes Care",
+      "title": "Analytics Engineer 1",
+      "location": "Remote in USA",
+      "url": "https://tandemdiabetes.wd12.myworkdayjobs.com/tandemdiabetes/job/Remote-US/Analytics-Engineer-I_JR101768?utm_source=Simplify&ref=Simplify",
+      "date_posted": "1d",
+      "days_ago": 1,
+      "first_seen": "2026-12-10T06:01:19.345523",
+      "category": "data"
+    },
+    {
       "company": "Remarcable",
       "title": "Associate Analytics Engineer 1",
       "location": "Vancouver, BC, Canada",
@@ -194,6 +214,36 @@
     }
   ],
   "software": [
+    {
+      "company": "Barrios",
+      "title": "New Grad Position",
+      "location": "Houston, TX",
+      "url": "https://careers-barrios.icims.com/jobs/3345/ground-software-engineer/job",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-10T06:01:19.345523",
+      "category": "software"
+    },
+    {
+      "company": "Life Fitness",
+      "title": "Software Engineer 1",
+      "location": "Schaumburg, IL",
+      "url": "https://lifefitness.wd1.myworkdayjobs.com/searchLFN/job/Schaumburg-IL/Software-Engineer-I_JR-025378?utm_source=Simplify&ref=Simplify",
+      "date_posted": "1d",
+      "days_ago": 1,
+      "first_seen": "2026-12-10T06:01:19.345523",
+      "category": "software"
+    },
+    {
+      "company": "Amentum",
+      "title": "Entry Level Software Engineer",
+      "location": "Fredericksburg, VADahlgren, VA",
+      "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0177513?utm_source=Simplify&ref=Simplify",
+      "date_posted": "1d",
+      "days_ago": 1,
+      "first_seen": "2026-12-10T06:01:19.345523",
+      "category": "software"
+    },
     {
       "company": "Sopra Steria I2S",
       "title": "New Grad Position",
