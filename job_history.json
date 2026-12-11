@@ -1,6 +1,16 @@
 {
   "data": [
     {
+      "company": "\ud83d\udd25 Roblox",
+      "title": "Data Scientist PhD Early Career - Economy \ud83c\udf93",
+      "location": "San Mateo, CA",
+      "url": "https://careers.roblox.com/jobs/8379556?gh_jid=8379556&utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-11T07:53:06.613588",
+      "category": "data"
+    },
+    {
       "company": "AAA Club Alliance",
       "title": "Entry Level Data Scientist",
       "location": "Costa Mesa, CA",
@@ -214,6 +224,56 @@
     }
   ],
   "software": [
+    {
+      "company": "General Dynamics Mission Systems",
+      "title": "Software Engineer Entry Level for Crypto and Cross Domain Solutions",
+      "location": "Scottsdale, AZ",
+      "url": "https://careers-gdms.icims.com/jobs/89328/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify",
+      "date_posted": "1d",
+      "days_ago": 1,
+      "first_seen": "2026-12-11T07:53:06.613588",
+      "category": "software"
+    },
+    {
+      "company": "Gauntlet Networks",
+      "title": "Quant Developer \u2013 Early Career",
+      "location": "6 locationsSFLARemote in USANYCRemote in CanadaUnited States",
+      "url": "https://jobs.lever.co/gauntlet/978063ac-f71a-4bfa-973a-4de0c65ec344/apply?utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-11T07:53:06.613588",
+      "category": "software"
+    },
+    {
+      "company": "AgentDynamics",
+      "title": "Forward Deployed Software Engineer \u2013 Early Career",
+      "location": "SF",
+      "url": "https://jobs.ashbyhq.com/agentdynamics/b96f5d3b-7c7d-4715-b2c5-bddc32e9f346/application?embed=true&utm_source=Simplify&ref=Simplify",
+      "date_posted": "1d",
+      "days_ago": 1,
+      "first_seen": "2026-12-11T07:53:06.613588",
+      "category": "software"
+    },
+    {
+      "company": "Kaluza",
+      "title": "Software Engineer 1-2 - C2 Pipeline",
+      "location": "Bristol, UK",
+      "url": "https://jobs.ashbyhq.com/kaluza/79cbd3bd-f8c5-42ba-9594-f9dca20c1934/application?embed=true&utm_source=Simplify&ref=Simplify",
+      "date_posted": "1d",
+      "days_ago": 1,
+      "first_seen": "2026-12-11T07:53:06.613588",
+      "category": "software"
+    },
+    {
+      "company": "Cybernetic Labs",
+      "title": "Software Engineer New Grad - Product",
+      "location": "SF",
+      "url": "https://jobs.ashbyhq.com/netic/6186933a-249f-4700-a690-ebc621a24baf/application?embed=true&utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-11T07:53:06.613588",
+      "category": "software"
+    },
     {
       "company": "Barrios",
       "title": "New Grad Position",
