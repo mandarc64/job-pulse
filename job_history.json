@@ -1,6 +1,16 @@
 {
   "data": [
     {
+      "company": "Duly Health and Care",
+      "title": "Data Engineer 1",
+      "location": "Downers Grove, IL",
+      "url": "https://dulyhealthandcare.wd1.myworkdayjobs.com/Duly/job/Downers-Grove-Illinois/Data-Engineer-I_JR119990?utm_source=Simplify&ref=Simplify",
+      "date_posted": "1d",
+      "days_ago": 1,
+      "first_seen": "2026-12-12T07:57:58.215004",
+      "category": "data"
+    },
+    {
       "company": "\ud83d\udd25 Roblox",
       "title": "Data Scientist PhD Early Career - Economy \ud83c\udf93",
       "location": "San Mateo, CA",
@@ -159,29 +169,19 @@
       "days_ago": 0,
       "first_seen": "2026-12-02T13:26:37.015709",
       "category": "data"
-    },
-    {
-      "company": "Fifth Third Bank",
-      "title": "Data Scientist New Grad - Decision Sciences Group",
-      "location": "Cincinnati, OH",
-      "url": "https://fifththird.wd5.myworkdayjobs.com/en-US/53careers/job/Cincinnati-OH/Data-Scientist--Decision-Sciences-Group--Graduate-Program-_R75599?utm_source=Simplify&ref=Simplify",
-      "date_posted": "1d",
-      "days_ago": 1,
-      "first_seen": "2026-12-01T06:20:59.808958",
-      "category": "data"
-    },
-    {
-      "company": "Frontier Economics",
-      "title": "Junior Data Scientist",
-      "location": "London, UK",
-      "url": "https://frontiereconomics.wd3.myworkdayjobs.com/Frontier_Economics_Careers/job/London/XMLNAME-2027-Junior-Data-Scientist---London_JR10258?utm_source=Simplify&ref=Simplify",
-      "date_posted": "1d",
-      "days_ago": 1,
-      "first_seen": "2026-12-01T06:20:59.808958",
-      "category": "data"
     }
   ],
   "ai_ml": [
+    {
+      "company": "Trinzic",
+      "title": "Entry Level Software Engineer - Flight Software and Computer Vision",
+      "location": "Mountain View, CA",
+      "url": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Moffett-Field-California/Entry-Level-Software-Engineer---Flight-Software-and-Computer-Vision_R3002155-1?utm_source=Simplify&ref=Simplify",
+      "date_posted": "1d",
+      "days_ago": 1,
+      "first_seen": "2026-12-12T07:57:58.215004",
+      "category": "ai_ml"
+    },
     {
       "company": "Persona AI",
       "title": "Machine Learning Engineer 1",
@@ -211,19 +211,89 @@
       "days_ago": 1,
       "first_seen": "2026-12-03T17:43:01.776903",
       "category": "ai_ml"
-    },
-    {
-      "company": "\ud83d\udd25 NVIDIA",
-      "title": "Deep Learning Software Engineer New Grad - Inference and Model Optimization \ud83c\udf93",
-      "location": "Remote in USAUnited States",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928?utm_source=Simplify&ref=Simplify",
-      "date_posted": "1d",
-      "days_ago": 1,
-      "first_seen": "2026-12-01T06:20:59.808958",
-      "category": "ai_ml"
     }
   ],
   "software": [
+    {
+      "company": "\ud83d\udd25 SpaceX",
+      "title": "Software Engineer New Grad - Software",
+      "location": "Hawthorne, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8743440002?utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-12T07:57:58.215004",
+      "category": "software"
+    },
+    {
+      "company": "\u21b3",
+      "title": "Entry Level Software Engineer - Mines Spring 2027",
+      "location": "Seattle, WAChicago, IL",
+      "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5508984008?utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-12T07:57:58.215004",
+      "category": "software"
+    },
+    {
+      "company": "\u21b3",
+      "title": "Entry Level Software Engineer - NC State Spring 2027",
+      "location": "United States",
+      "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509001008?utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-12T07:57:58.215004",
+      "category": "software"
+    },
+    {
+      "company": "\u21b3",
+      "title": "Entry Level Software Engineer",
+      "location": "Seattle, WAChicago, IL",
+      "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509035008?utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-12T07:57:58.215004",
+      "category": "software"
+    },
+    {
+      "company": "\u21b3",
+      "title": "Entry Level Software Engineer",
+      "location": "Seattle, WAChicago, IL",
+      "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509047008?utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-12T07:57:58.215004",
+      "category": "software"
+    },
+    {
+      "company": "\u21b3",
+      "title": "Entry Level Software Engineer",
+      "location": "Seattle, WAChicago, IL",
+      "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509055008?utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-12T07:57:58.215004",
+      "category": "software"
+    },
+    {
+      "company": "DMC Engineering",
+      "title": "Entry Level Software Engineer - University of Dayton",
+      "location": "Seattle, WAChicago, IL",
+      "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509058008?utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-12T07:57:58.215004",
+      "category": "software"
+    },
+    {
+      "company": "Alarm.com",
+      "title": "Software Engineer 1 \u2013 Android",
+      "location": "Tysons, VA",
+      "url": "https://job-boards.greenhouse.io/alarmcom/jobs/8958980002?utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-12T07:57:58.215004",
+      "category": "software"
+    },
     {
       "company": "General Dynamics Mission Systems",
       "title": "Software Engineer Entry Level for Crypto and Cross Domain Solutions",
@@ -742,46 +812,6 @@
       "date_posted": "0d",
       "days_ago": 0,
       "first_seen": "2026-12-02T13:26:37.015709",
-      "category": "software"
-    },
-    {
-      "company": "RTX",
-      "title": "Software Engineer 1",
-      "location": "Cedar Rapids, IA",
-      "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-130--5350-C-Ave-NE--BLDG-130/Software-Engineer-I--Onsite-_01891149?utm_source=Simplify&ref=Simplify",
-      "date_posted": "1d",
-      "days_ago": 1,
-      "first_seen": "2026-12-01T06:20:59.808958",
-      "category": "software"
-    },
-    {
-      "company": "Torch Technologies",
-      "title": "Entry Level Software Engineer",
-      "location": "Huntsville, AL",
-      "url": "https://starfish.wd501.myworkdayjobs.com/Careers/job/Huntsville-AL/Entry-Level-Software-Engineer_R2232?utm_source=Simplify&ref=Simplify",
-      "date_posted": "1d",
-      "days_ago": 1,
-      "first_seen": "2026-12-01T06:20:59.808958",
-      "category": "software"
-    },
-    {
-      "company": "BRG",
-      "title": "Junior Software Engineer",
-      "location": "Chicago, IL",
-      "url": "https://thinkbrg.wd5.myworkdayjobs.com/en-US/BRG_External_Career_Site/job/Chicago-IL/Junior-Software-Engineer_JR101279?utm_source=Simplify&ref=Simplify",
-      "date_posted": "1d",
-      "days_ago": 1,
-      "first_seen": "2026-12-01T06:20:59.808958",
-      "category": "software"
-    },
-    {
-      "company": "Third Bridge Group",
-      "title": "Associate/Junior Software Engineer",
-      "location": "London, UK",
-      "url": "https://job-boards.eu.greenhouse.io/thirdbridge/jobs/5054904101?gh_jid=5054904101&utm_source=Simplify&ref=Simplify",
-      "date_posted": "0d",
-      "days_ago": 0,
-      "first_seen": "2026-12-01T06:20:59.808958",
       "category": "software"
     }
   ]
