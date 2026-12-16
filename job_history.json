@@ -1,6 +1,16 @@
 {
   "data": [
     {
+      "company": "Actfore",
+      "title": "Junior Data Scientist",
+      "location": "Reston, VA",
+      "url": "https://actfore.bamboohr.com/careers/58/?utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-16T07:35:25.695008",
+      "category": "data"
+    },
+    {
       "company": "Avanade",
       "title": "Data Engineer New Grad",
       "location": "Toronto, ON, Canada",
@@ -109,29 +119,19 @@
       "days_ago": 0,
       "first_seen": "2026-12-08T04:44:55.385665",
       "category": "data"
-    },
-    {
-      "company": "\u21b3",
-      "title": "Early Career Analyst - Real Estate - Data Science",
-      "location": "Dallas, TX",
-      "url": "https://invesco.wd1.myworkdayjobs.com/IVZearlycareers/job/Dallas-Texas/Early-Career-Analyst---Real-Estate--Data-Science-_R-15938-1?utm_source=Simplify&ref=Simplify",
-      "date_posted": "1d",
-      "days_ago": 1,
-      "first_seen": "2026-12-05T22:32:50.038001",
-      "category": "data"
-    },
-    {
-      "company": "Invesco",
-      "title": "Early Career Analyst - Real Estate - Data Science",
-      "location": "Dallas, TX",
-      "url": "https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/Dallas-Texas/Early-Career-Analyst---Real-Estate--Data-Science-_R-15938-2?utm_source=Simplify&ref=Simplify",
-      "date_posted": "1d",
-      "days_ago": 1,
-      "first_seen": "2026-12-05T22:32:50.038001",
-      "category": "data"
     }
   ],
   "ai_ml": [
+    {
+      "company": "\ud83d\udd25 Roblox",
+      "title": "Machine Learning Engineer \u2013 Early Career",
+      "location": "San Mateo, CA",
+      "url": "https://careers.roblox.com/jobs/8486186?gh_jid=8486186&utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-16T07:35:25.695008",
+      "category": "ai_ml"
+    },
     {
       "company": "Trinzic",
       "title": "Entry Level Software Engineer - Flight Software and Computer Vision",
@@ -164,6 +164,176 @@
     }
   ],
   "software": [
+    {
+      "company": "Tandem Diabetes Care",
+      "title": "Embedded Software Engineer 1",
+      "location": "United States",
+      "url": "https://tandemdiabetes.wd12.myworkdayjobs.com/tandemdiabetes/job/California---High-Bluff/Embedded-Software-Engineer-I_JR101820-1?utm_source=Simplify&ref=Simplify",
+      "date_posted": "1d",
+      "days_ago": 1,
+      "first_seen": "2026-12-16T07:35:25.695008",
+      "category": "software"
+    },
+    {
+      "company": "\u21b3",
+      "title": "Application Software Engineer 1",
+      "location": "Eden Prairie, MN",
+      "url": "https://recruiting2.ultipro.com/RFA1000RFAE/JobBoard/c6360fd1-bd6a-45b8-984f-6d7b65050c8b/OpportunityDetail?opportunityId=2b5688b9-4ce8-4da8-9909-5a8c783c9d03&utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-16T07:35:25.695008",
+      "category": "software"
+    },
+    {
+      "company": "RFA Engineering",
+      "title": "Entry Level Software Engineer",
+      "location": "Dubuque, IA",
+      "url": "https://recruiting2.ultipro.com/RFA1000RFAE/JobBoard/c6360fd1-bd6a-45b8-984f-6d7b65050c8b/OpportunityDetail?opportunityId=209c7b7f-cd94-47ce-854c-e9be9df91db1&utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-16T07:35:25.695008",
+      "category": "software"
+    },
+    {
+      "company": "L3Harris Technologies",
+      "title": "Associate Software Engineer New Grad",
+      "location": "Salt Lake City, UT",
+      "url": "https://jobs.l3harris.com/job/Salt-Lake-City-Associate,-Software-Engineer-UT-84116/1458805500/?ats=successfactors&utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-16T07:35:25.695008",
+      "category": "software"
+    },
+    {
+      "company": "\u21b3",
+      "title": "Entry Level Software Engineer",
+      "location": "Dahlgren, VA",
+      "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0177709?utm_source=Simplify&ref=Simplify",
+      "date_posted": "1d",
+      "days_ago": 1,
+      "first_seen": "2026-12-16T07:35:25.695008",
+      "category": "software"
+    },
+    {
+      "company": "\u21b3",
+      "title": "Entry Level Software Engineer",
+      "location": "Dahlgren, VA",
+      "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0177713?utm_source=Simplify&ref=Simplify",
+      "date_posted": "1d",
+      "days_ago": 1,
+      "first_seen": "2026-12-16T07:35:25.695008",
+      "category": "software"
+    },
+    {
+      "company": "\u21b3",
+      "title": "Entry Level Software Engineer",
+      "location": "Dahlgren, VA",
+      "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0177711-1?utm_source=Simplify&ref=Simplify",
+      "date_posted": "1d",
+      "days_ago": 1,
+      "first_seen": "2026-12-16T07:35:25.695008",
+      "category": "software"
+    },
+    {
+      "company": "\u21b3",
+      "title": "Entry Level Software Engineer",
+      "location": "Dahlgren, VA",
+      "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0177714?utm_source=Simplify&ref=Simplify",
+      "date_posted": "1d",
+      "days_ago": 1,
+      "first_seen": "2026-12-16T07:35:25.695008",
+      "category": "software"
+    },
+    {
+      "company": "\u21b3",
+      "title": "Entry Level Software Engineer",
+      "location": "Dahlgren, VA",
+      "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0177712?utm_source=Simplify&ref=Simplify",
+      "date_posted": "1d",
+      "days_ago": 1,
+      "first_seen": "2026-12-16T07:35:25.695008",
+      "category": "software"
+    },
+    {
+      "company": "Amentum",
+      "title": "Entry Level Software Engineer",
+      "location": "Dahlgren, VA",
+      "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0177710?utm_source=Simplify&ref=Simplify",
+      "date_posted": "1d",
+      "days_ago": 1,
+      "first_seen": "2026-12-16T07:35:25.695008",
+      "category": "software"
+    },
+    {
+      "company": "MiniMed",
+      "title": "Software Engineer 1 - Mobile Apps",
+      "location": "San Diego, CA",
+      "url": "https://mdtkangaroo.wd108.myworkdayjobs.com/MiniMedCareers/job/San-Diego-California-United-States-of-America/Software-Engineer-I---Mobile-Apps_R-802737?utm_source=Simplify&ref=Simplify",
+      "date_posted": "1d",
+      "days_ago": 1,
+      "first_seen": "2026-12-16T07:35:25.695008",
+      "category": "software"
+    },
+    {
+      "company": "Nordson",
+      "title": "Software Engineer 1",
+      "location": "Carlsbad, CA",
+      "url": "https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/USA---California---Carlsbad/Software-Engineer-I_REQ54101?utm_source=Simplify&ref=Simplify",
+      "date_posted": "1d",
+      "days_ago": 1,
+      "first_seen": "2026-12-16T07:35:25.695008",
+      "category": "software"
+    },
+    {
+      "company": "Trinzic",
+      "title": "Junior Software Engineer",
+      "location": "Beavercreek, OH",
+      "url": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Beavercreek-Ohio/Junior-Software-Engineer_R3002261?utm_source=Simplify&ref=Simplify",
+      "date_posted": "1d",
+      "days_ago": 1,
+      "first_seen": "2026-12-16T07:35:25.695008",
+      "category": "software"
+    },
+    {
+      "company": "DMC Engineering",
+      "title": "Entry Level Software Engineer",
+      "location": "Seattle, WAChicago, IL",
+      "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5511361008?utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-16T07:35:25.695008",
+      "category": "software"
+    },
+    {
+      "company": "\u21b3",
+      "title": "Frontend Software Engineer \u2013 Early Career",
+      "location": "San Mateo, CA",
+      "url": "https://careers.roblox.com/jobs/8430269?gh_jid=8430269&utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-16T07:35:25.695008",
+      "category": "software"
+    },
+    {
+      "company": "\u21b3",
+      "title": "Software Engineer \u2013 Early Career",
+      "location": "San Mateo, CA",
+      "url": "https://careers.roblox.com/jobs/8435831?gh_jid=8435831&utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-16T07:35:25.695008",
+      "category": "software"
+    },
+    {
+      "company": "\ud83d\udd25 Roblox",
+      "title": "Software Engineer \u2013 Early Career - Rendering",
+      "location": "Vancouver, BC, Canada",
+      "url": "https://careers.roblox.com/jobs/8435829?gh_jid=8435829&utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-16T07:35:25.695008",
+      "category": "software"
+    },
     {
       "company": "\u21b3",
       "title": "Software Engineer 1 - Session Replay - Product Engineering",
@@ -612,26 +782,6 @@
       "date_posted": "0d",
       "days_ago": 0,
       "first_seen": "2026-12-08T04:44:55.385665",
-      "category": "software"
-    },
-    {
-      "company": "Sopra Steria I2S",
-      "title": "New Grad Position",
-      "location": "Bundesweit, DE",
-      "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000165036683-cloud-architect-m-w-d-?oga=true",
-      "date_posted": "2d",
-      "days_ago": 2,
-      "first_seen": "2026-12-05T22:32:50.038001",
-      "category": "software"
-    },
-    {
-      "company": "Sopra Steria I2S",
-      "title": "New Grad Position",
-      "location": "Bundesweit, DE",
-      "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000165039387-graduate-program-cloud-computing?oga=true",
-      "date_posted": "2d",
-      "days_ago": 2,
-      "first_seen": "2026-12-05T22:32:50.038001",
       "category": "software"
     }
   ]
