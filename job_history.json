@@ -1,6 +1,46 @@
 {
   "data": [
     {
+      "company": "CoorsTek",
+      "title": "Data Engineer 1",
+      "location": "Golden, CO",
+      "url": "https://coorstek.wd1.myworkdayjobs.com/CoorsTekCareers/job/Golden-CO/Data-Engineer-I_R-114845?utm_source=Simplify&ref=Simplify",
+      "date_posted": "1d",
+      "days_ago": 1,
+      "first_seen": "2026-12-17T20:13:19.720090",
+      "category": "data"
+    },
+    {
+      "company": "PetSafe Brands",
+      "title": "Data Engineer 1",
+      "location": "Knoxville, TN",
+      "url": "https://radiosystemscorporation.wd501.myworkdayjobs.com/psbcareers/job/RSC-Knoxville/Data-Engineer-I_JR101119?utm_source=Simplify&ref=Simplify",
+      "date_posted": "1d",
+      "days_ago": 1,
+      "first_seen": "2026-12-17T20:13:19.720090",
+      "category": "data"
+    },
+    {
+      "company": "SDI Presence",
+      "title": "Junior Data Engineer",
+      "location": "United States",
+      "url": "https://jobs.jobvite.com/sdipresence/job/oQkeBfwJ?nl=1&nl=1&fr=false&utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-17T20:13:19.720090",
+      "category": "data"
+    },
+    {
+      "company": "CLEAR",
+      "title": "Data Engineer 1",
+      "location": "NYC",
+      "url": "https://job-boards.greenhouse.io/clear/jobs/8486476?utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-17T20:13:19.720090",
+      "category": "data"
+    },
+    {
       "company": "Actfore",
       "title": "Junior Data Scientist",
       "location": "Reston, VA",
@@ -164,6 +204,56 @@
     }
   ],
   "software": [
+    {
+      "company": "\u21b3",
+      "title": "Junior Embedded Software Engineer - IoT",
+      "location": "Dartford, UK",
+      "url": "https://helvarhelvarc-690395.careers.hibob.com/jobs/5d93b607-224f-4dcf-b471-62d71c0a33e6?utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-17T20:13:19.720090",
+      "category": "software"
+    },
+    {
+      "company": "Helvar",
+      "title": "Junior Embedded Software Engineer - IoT",
+      "location": "Dartford, UK",
+      "url": "https://helvarhelvarc-690395.careers.hibob.com/jobs/70bf68a9-df8b-4385-8c27-b8765507b66b?utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-17T20:13:19.720090",
+      "category": "software"
+    },
+    {
+      "company": "Republic Services",
+      "title": "Full Stack Engineer 1",
+      "location": "Remote in USA",
+      "url": "https://republic.wd5.myworkdayjobs.com/Republic/job/Remote---USA/Full-Stack-Engineer-I_R-190283?utm_source=Simplify&ref=Simplify",
+      "date_posted": "1d",
+      "days_ago": 1,
+      "first_seen": "2026-12-17T20:13:19.720090",
+      "category": "software"
+    },
+    {
+      "company": "Ciena",
+      "title": "Software Engineer New Grad",
+      "location": "Edinburgh, UK",
+      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/UK--Edinburgh---19A-Canning-St/Software-Engineer---New-Grad--UK-_R032270?utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-17T20:13:19.720090",
+      "category": "software"
+    },
+    {
+      "company": "Gauntlet Networks",
+      "title": "Software Engineer \u2013 Early Career",
+      "location": "5 locationsSFLARemote in USANYCRemote in Canada",
+      "url": "https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565/apply?utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-17T20:13:19.720090",
+      "category": "software"
+    },
     {
       "company": "Quantium",
       "title": "Software Engineer New Grad",
