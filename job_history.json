@@ -1,6 +1,16 @@
 {
   "data": [
     {
+      "company": "Tyson Foods",
+      "title": "Data Engineer 1",
+      "location": "Springdale, AR",
+      "url": "https://tysonfoods.wd5.myworkdayjobs.com/TSN/job/Tyson-on-Thompson---Springdale-Arkansas/Data-Engineer-I_R0501358?utm_source=Simplify&ref=Simplify",
+      "date_posted": "1d",
+      "days_ago": 1,
+      "first_seen": "2026-12-18T20:15:38.420060",
+      "category": "data"
+    },
+    {
       "company": "CoorsTek",
       "title": "Data Engineer 1",
       "location": "Golden, CO",
@@ -204,6 +214,26 @@
     }
   ],
   "software": [
+    {
+      "company": "Amentum",
+      "title": "Software Engineer 1",
+      "location": "Hanover, MD",
+      "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-MD-Hanover/Software-Engineer-1_R0178796-1?utm_source=Simplify&ref=Simplify",
+      "date_posted": "1d",
+      "days_ago": 1,
+      "first_seen": "2026-12-18T20:15:38.420060",
+      "category": "software"
+    },
+    {
+      "company": "InstaLILY",
+      "title": "Software Engineer 1",
+      "location": "Toronto, ON, Canada",
+      "url": "https://job-boards.greenhouse.io/instalilyai/jobs/4421635009?utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-18T20:15:38.420060",
+      "category": "software"
+    },
     {
       "company": "\u21b3",
       "title": "Junior Embedded Software Engineer - IoT",
