@@ -1,6 +1,26 @@
 {
   "data": [
     {
+      "company": "Royal Bank of Canada",
+      "title": "Data Engineer New Grad",
+      "location": "Toronto, ON, Canada",
+      "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Data-Engineer---New-Grad_R-0000195391?utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-21T22:48:13.304759",
+      "category": "data"
+    },
+    {
+      "company": "State of Georgia",
+      "title": "Data Engineer 1",
+      "location": "Atlanta, GA",
+      "url": "https://georgia.wd5.myworkdayjobs.com/TGC/job/Atlanta/Data-Engineer-I_JR0000009528?utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-21T22:48:13.304759",
+      "category": "data"
+    },
+    {
       "company": "Tyson Foods",
       "title": "Data Engineer 1",
       "location": "Springdale, AR",
@@ -99,29 +119,19 @@
       "days_ago": 0,
       "first_seen": "2026-12-11T07:53:06.613588",
       "category": "data"
-    },
-    {
-      "company": "AAA Club Alliance",
-      "title": "Entry Level Data Scientist",
-      "location": "Costa Mesa, CA",
-      "url": "https://ace.wd5.myworkdayjobs.com/careers/job/Costa-Mesa-CA/Entry-Level-Data-Scientist_JR202640731?utm_source=Simplify&ref=Simplify",
-      "date_posted": "1d",
-      "days_ago": 1,
-      "first_seen": "2026-12-10T06:01:19.345523",
-      "category": "data"
-    },
-    {
-      "company": "Tandem Diabetes Care",
-      "title": "Analytics Engineer 1",
-      "location": "Remote in USA",
-      "url": "https://tandemdiabetes.wd12.myworkdayjobs.com/tandemdiabetes/job/Remote-US/Analytics-Engineer-I_JR101768?utm_source=Simplify&ref=Simplify",
-      "date_posted": "1d",
-      "days_ago": 1,
-      "first_seen": "2026-12-10T06:01:19.345523",
-      "category": "data"
     }
   ],
   "ai_ml": [
+    {
+      "company": "Royal Bank of Canada",
+      "title": "Machine Learning Software Engineer New Grad",
+      "location": "Montreal, QC, Canada",
+      "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/MONTRAL-Quebec-Canada/Machine-Learning-Software-Engineer---New-Grad_R-0000195033?utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-21T22:48:13.304759",
+      "category": "ai_ml"
+    },
     {
       "company": "\ud83d\udd25 Roblox",
       "title": "Machine Learning Engineer \u2013 Early Career",
@@ -144,6 +154,36 @@
     }
   ],
   "software": [
+    {
+      "company": "RTX",
+      "title": "Software Engineer New Grad",
+      "location": "Annapolis, MD",
+      "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MD-ANNAPOLIS-906--2551-Riva-Rd--BLDG-906/Software-Engineer-New-Grad--Onsite-_01894343?utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-21T22:48:13.304759",
+      "category": "software"
+    },
+    {
+      "company": "tastytrade",
+      "title": "Junior Software Engineer",
+      "location": "Chicago, IL",
+      "url": "https://job-boards.greenhouse.io/tastytrade/jobs/6303681004?utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-21T22:48:13.304759",
+      "category": "software"
+    },
+    {
+      "company": "Tastylive",
+      "title": "Junior Software Engineer",
+      "location": "Chicago, IL",
+      "url": "https://job-boards.greenhouse.io/tastylive/jobs/6303684004?utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-21T22:48:13.304759",
+      "category": "software"
+    },
     {
       "company": "Freetrade",
       "title": "Junior iOS Engineer",
@@ -622,36 +662,6 @@
       "date_posted": "0d",
       "days_ago": 0,
       "first_seen": "2026-12-11T07:53:06.613588",
-      "category": "software"
-    },
-    {
-      "company": "Barrios",
-      "title": "New Grad Position",
-      "location": "Houston, TX",
-      "url": "https://careers-barrios.icims.com/jobs/3345/ground-software-engineer/job",
-      "date_posted": "0d",
-      "days_ago": 0,
-      "first_seen": "2026-12-10T06:01:19.345523",
-      "category": "software"
-    },
-    {
-      "company": "Life Fitness",
-      "title": "Software Engineer 1",
-      "location": "Schaumburg, IL",
-      "url": "https://lifefitness.wd1.myworkdayjobs.com/searchLFN/job/Schaumburg-IL/Software-Engineer-I_JR-025378?utm_source=Simplify&ref=Simplify",
-      "date_posted": "1d",
-      "days_ago": 1,
-      "first_seen": "2026-12-10T06:01:19.345523",
-      "category": "software"
-    },
-    {
-      "company": "Amentum",
-      "title": "Entry Level Software Engineer",
-      "location": "Fredericksburg, VADahlgren, VA",
-      "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0177513?utm_source=Simplify&ref=Simplify",
-      "date_posted": "1d",
-      "days_ago": 1,
-      "first_seen": "2026-12-10T06:01:19.345523",
       "category": "software"
     }
   ]
