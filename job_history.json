@@ -1,6 +1,36 @@
 {
   "data": [
     {
+      "company": "BDO Canada",
+      "title": "Business Analyst New Grad - Data & Analytics",
+      "location": "6 locationsToronto, ON, CanadaCalgary, AB, CanadaOakville, ON, CanadaOttawa, ON, CanadaVancouver, BC, CanadaHalifax Regional Municipality, NS, Canada",
+      "url": "https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Business-Analyst--Data---Analytics--New-Grad----May-2027_JR7560?utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-23T20:59:40.786237",
+      "category": "data"
+    },
+    {
+      "company": "Deluxe Media",
+      "title": "Junior Data Scientist",
+      "location": "London, UK",
+      "url": "https://bydeluxe.wd5.myworkdayjobs.com/en-US/Deluxe_External/job/UK-GB-London/Junior-Data-Scientist_R0016578?utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-23T20:59:40.786237",
+      "category": "data"
+    },
+    {
+      "company": "Aflac",
+      "title": "IT Data Engineer 1 - AI/LLM",
+      "location": "Remote in USAUnited States",
+      "url": "https://careers.aflac.com/job/IT-Data-Engineer-I-(AILLM",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-23T20:59:40.786237",
+      "category": "data"
+    },
+    {
       "company": "Churchill Downs",
       "title": "Junior Data Analyst",
       "location": "Louisville, KY",
@@ -109,19 +139,19 @@
       "days_ago": 0,
       "first_seen": "2026-12-15T12:23:04.871434",
       "category": "data"
-    },
-    {
-      "company": "Duly Health and Care",
-      "title": "Data Engineer 1",
-      "location": "Downers Grove, IL",
-      "url": "https://dulyhealthandcare.wd1.myworkdayjobs.com/Duly/job/Downers-Grove-Illinois/Data-Engineer-I_JR119990?utm_source=Simplify&ref=Simplify",
-      "date_posted": "1d",
-      "days_ago": 1,
-      "first_seen": "2026-12-12T07:57:58.215004",
-      "category": "data"
     }
   ],
   "ai_ml": [
+    {
+      "company": "Cognitiv",
+      "title": "Machine Learning Engineer New Grad - Features",
+      "location": "San Mateo, CA",
+      "url": "https://job-boards.greenhouse.io/cognitiv/jobs/4567394009?utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-23T20:59:40.786237",
+      "category": "ai_ml"
+    },
     {
       "company": "Royal Bank of Canada",
       "title": "Machine Learning Software Engineer New Grad",
@@ -141,19 +171,49 @@
       "days_ago": 0,
       "first_seen": "2026-12-16T07:35:25.695008",
       "category": "ai_ml"
-    },
-    {
-      "company": "Trinzic",
-      "title": "Entry Level Software Engineer - Flight Software and Computer Vision",
-      "location": "Mountain View, CA",
-      "url": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Moffett-Field-California/Entry-Level-Software-Engineer---Flight-Software-and-Computer-Vision_R3002155-1?utm_source=Simplify&ref=Simplify",
-      "date_posted": "1d",
-      "days_ago": 1,
-      "first_seen": "2026-12-12T07:57:58.215004",
-      "category": "ai_ml"
     }
   ],
   "software": [
+    {
+      "company": "Datalab USA",
+      "title": "Production Programmer \u2013 Entry Level SQL Developer",
+      "location": "Germantown, MD",
+      "url": "https://jobs.lever.co/datalabusa/48aee321-77e5-41f2-b847-06274c190c28/apply?utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-23T20:59:40.786237",
+      "category": "software"
+    },
+    {
+      "company": "\ud83d\udd25 NVIDIA",
+      "title": "Software Engineer New Grad - Full Stack",
+      "location": "United States",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--Full-Stack---New-College-Grad-2027_JR2031572?utm_source=Simplify&ref=Simplify",
+      "date_posted": "1d",
+      "days_ago": 1,
+      "first_seen": "2026-12-23T20:59:40.786237",
+      "category": "software"
+    },
+    {
+      "company": "Tangram Flex",
+      "title": "Software Engineer 1",
+      "location": "Dayton, OH",
+      "url": "https://tangramflex.bamboohr.com/careers/157/?utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-23T20:59:40.786237",
+      "category": "software"
+    },
+    {
+      "company": "GreatAmerica Financial Services",
+      "title": "Software Engineer 1",
+      "location": "Cedar Rapids, IA",
+      "url": "https://greatamerica.wd12.myworkdayjobs.com/en-US/greatamericacareers/job/Cedar-Rapids-IA/Software-Engineer-I_JR1279-1?utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-23T20:59:40.786237",
+      "category": "software"
+    },
     {
       "company": "\u21b3",
       "title": "Embedded Software Engineer \u2013 Early Career",
@@ -582,86 +642,6 @@
       "date_posted": "0d",
       "days_ago": 0,
       "first_seen": "2026-12-15T12:23:04.871434",
-      "category": "software"
-    },
-    {
-      "company": "\ud83d\udd25 SpaceX",
-      "title": "Software Engineer New Grad - Software",
-      "location": "Hawthorne, CA",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8743440002?utm_source=Simplify&ref=Simplify",
-      "date_posted": "0d",
-      "days_ago": 0,
-      "first_seen": "2026-12-12T07:57:58.215004",
-      "category": "software"
-    },
-    {
-      "company": "\u21b3",
-      "title": "Entry Level Software Engineer - Mines Spring 2027",
-      "location": "Seattle, WAChicago, IL",
-      "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5508984008?utm_source=Simplify&ref=Simplify",
-      "date_posted": "0d",
-      "days_ago": 0,
-      "first_seen": "2026-12-12T07:57:58.215004",
-      "category": "software"
-    },
-    {
-      "company": "\u21b3",
-      "title": "Entry Level Software Engineer - NC State Spring 2027",
-      "location": "United States",
-      "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509001008?utm_source=Simplify&ref=Simplify",
-      "date_posted": "0d",
-      "days_ago": 0,
-      "first_seen": "2026-12-12T07:57:58.215004",
-      "category": "software"
-    },
-    {
-      "company": "\u21b3",
-      "title": "Entry Level Software Engineer",
-      "location": "Seattle, WAChicago, IL",
-      "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509035008?utm_source=Simplify&ref=Simplify",
-      "date_posted": "0d",
-      "days_ago": 0,
-      "first_seen": "2026-12-12T07:57:58.215004",
-      "category": "software"
-    },
-    {
-      "company": "\u21b3",
-      "title": "Entry Level Software Engineer",
-      "location": "Seattle, WAChicago, IL",
-      "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509047008?utm_source=Simplify&ref=Simplify",
-      "date_posted": "0d",
-      "days_ago": 0,
-      "first_seen": "2026-12-12T07:57:58.215004",
-      "category": "software"
-    },
-    {
-      "company": "\u21b3",
-      "title": "Entry Level Software Engineer",
-      "location": "Seattle, WAChicago, IL",
-      "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509055008?utm_source=Simplify&ref=Simplify",
-      "date_posted": "0d",
-      "days_ago": 0,
-      "first_seen": "2026-12-12T07:57:58.215004",
-      "category": "software"
-    },
-    {
-      "company": "DMC Engineering",
-      "title": "Entry Level Software Engineer - University of Dayton",
-      "location": "Seattle, WAChicago, IL",
-      "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509058008?utm_source=Simplify&ref=Simplify",
-      "date_posted": "0d",
-      "days_ago": 0,
-      "first_seen": "2026-12-12T07:57:58.215004",
-      "category": "software"
-    },
-    {
-      "company": "Alarm.com",
-      "title": "Software Engineer 1 \u2013 Android",
-      "location": "Tysons, VA",
-      "url": "https://job-boards.greenhouse.io/alarmcom/jobs/8958980002?utm_source=Simplify&ref=Simplify",
-      "date_posted": "0d",
-      "days_ago": 0,
-      "first_seen": "2026-12-12T07:57:58.215004",
       "category": "software"
     }
   ]
