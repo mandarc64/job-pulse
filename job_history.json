@@ -1,6 +1,26 @@
 {
   "data": [
     {
+      "company": "Deluxe Media",
+      "title": "Junior Data Scientist",
+      "location": "London, UKGermanyUnited Kingdom",
+      "url": "https://bydeluxe.wd5.myworkdayjobs.com/en-US/Deluxe_External/job/UK-GB-London/Junior-Data-Scientist_R0016580?utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-24T20:58:33.689026",
+      "category": "data"
+    },
+    {
+      "company": "Gainwell Technologies",
+      "title": "Early Career Business Analyst",
+      "location": "Remote in USA",
+      "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Early-Career-Business-Analyst-NY-99999/1455777800/?ats=successfactors&utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-24T20:58:33.689026",
+      "category": "data"
+    },
+    {
       "company": "BDO Canada",
       "title": "Business Analyst New Grad - Data & Analytics",
       "location": "6 locationsToronto, ON, CanadaCalgary, AB, CanadaOakville, ON, CanadaOttawa, ON, CanadaVancouver, BC, CanadaHalifax Regional Municipality, NS, Canada",
@@ -174,6 +194,66 @@
     }
   ],
   "software": [
+    {
+      "company": "Frost",
+      "title": "Software Engineer 1 - Financial Crimes",
+      "location": "5 locationsHouston, TXAustin, TXDallas, TXSan Antonio, TXFort Worth, TX",
+      "url": "https://frostbank.wd5.myworkdayjobs.com/External/job/San-Antonio-TX---One-Frost/Software-Engineer-I---Financial-Crimes_R262568?utm_source=Simplify&ref=Simplify",
+      "date_posted": "1d",
+      "days_ago": 1,
+      "first_seen": "2026-12-24T20:58:33.689026",
+      "category": "software"
+    },
+    {
+      "company": "Genuine Parts Company",
+      "title": "Software Engineer 1",
+      "location": "Birmingham, AL",
+      "url": "https://genpt.wd1.myworkdayjobs.com/Careers/job/Birmingham-AL-USA/Software-Engineer-I_R26_0000041860?utm_source=Simplify&ref=Simplify",
+      "date_posted": "1d",
+      "days_ago": 1,
+      "first_seen": "2026-12-24T20:58:33.689026",
+      "category": "software"
+    },
+    {
+      "company": "General Dynamics Information Technology",
+      "title": "Software Engineer Junior",
+      "location": "Tampa, FL",
+      "url": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-FL-Tampa/Software-Engineer-Jr_RQ234379-1?utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-24T20:58:33.689026",
+      "category": "software"
+    },
+    {
+      "company": "\u21b3",
+      "title": "Software Engineer 1",
+      "location": "Sunnyvale, CA",
+      "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220543?utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-24T20:58:33.689026",
+      "category": "software"
+    },
+    {
+      "company": "\u21b3",
+      "title": "Software Engineer 1",
+      "location": "Sunnyvale, CA",
+      "url": "https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220543-2?utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-24T20:58:33.689026",
+      "category": "software"
+    },
+    {
+      "company": "Hewlett Packard Enterprise",
+      "title": "Software Engineer 1",
+      "location": "Sunnyvale, CA",
+      "url": "https://hpe.wd5.myworkdayjobs.com/WFMathpe/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220543-3?utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-24T20:58:33.689026",
+      "category": "software"
+    },
     {
       "company": "Datalab USA",
       "title": "Production Programmer \u2013 Entry Level SQL Developer",
