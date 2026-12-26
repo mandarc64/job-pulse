@@ -1,6 +1,16 @@
 {
   "data": [
     {
+      "company": "Evri",
+      "title": "Operations Intelligence Data Analyst New Grad - Operations Intelligence",
+      "location": "Morley, UK",
+      "url": "https://jobs.dayforcehcm.com/en-GB/evri/CANDIDATEPORTAL/jobs/11884?utm_source=Simplify&ref=Simplify",
+      "date_posted": "4d",
+      "days_ago": 4,
+      "first_seen": "2026-12-26T19:51:54.338167",
+      "category": "data"
+    },
+    {
       "company": "Deluxe Media",
       "title": "Junior Data Scientist",
       "location": "London, UKGermanyUnited Kingdom",
@@ -139,26 +149,6 @@
       "days_ago": 0,
       "first_seen": "2026-12-16T07:35:25.695008",
       "category": "data"
-    },
-    {
-      "company": "Avanade",
-      "title": "Data Engineer New Grad",
-      "location": "Toronto, ON, Canada",
-      "url": "https://accenture.wd103.myworkdayjobs.com/AvanadeCareers/job/Toronto-40-King-St-W-Corp/Data-Engineer--Graduate-Opportunity_R00381289?utm_source=Simplify&ref=Simplify",
-      "date_posted": "4d",
-      "days_ago": 4,
-      "first_seen": "2026-12-15T12:23:04.871434",
-      "category": "data"
-    },
-    {
-      "company": "Pekin Insurance",
-      "title": "Data Engineer 1",
-      "location": "Pekin, IL",
-      "url": "https://recruiting.ultipro.com/PEK1000PEKIN/JobBoard/f50c3047-3e5f-4b04-8da7-b988adac0b54/OpportunityDetail?opportunityId=4261ebac-0628-477a-ae44-c75b12c3837a&utm_source=Simplify&ref=Simplify",
-      "date_posted": "0d",
-      "days_ago": 0,
-      "first_seen": "2026-12-15T12:23:04.871434",
-      "category": "data"
     }
   ],
   "ai_ml": [
@@ -194,6 +184,76 @@
     }
   ],
   "software": [
+    {
+      "company": "College Board",
+      "title": "Software Engineer 1 New Grad",
+      "location": "Remote in USAUnited States",
+      "url": "https://collegeboard.wd1.myworkdayjobs.com/CBCareers/job/Remote---USA/Software-Engineer-I--New-Grad-_REQ002974-1?utm_source=Simplify&ref=Simplify",
+      "date_posted": "2mo",
+      "days_ago": 60,
+      "first_seen": "2026-12-26T19:51:54.338167",
+      "category": "software"
+    },
+    {
+      "company": "\u21b3",
+      "title": "Software Engineer New Grad",
+      "location": "Bristol, UK",
+      "url": "https://lbg.wd3.myworkdayjobs.com/Graduate_careers/job/Bristol/Software-Engineer-Graduate-Scheme--Bristol-_163325-1?utm_source=Simplify&ref=Simplify",
+      "date_posted": "15d",
+      "days_ago": 15,
+      "first_seen": "2026-12-26T19:51:54.338167",
+      "category": "software"
+    },
+    {
+      "company": "\u21b3",
+      "title": "Software Engineer New Grad",
+      "location": "Leeds, UK",
+      "url": "https://lbg.wd3.myworkdayjobs.com/Graduate_careers/job/Leeds/Software-Engineer-Graduate-Scheme--Leeds-_163381-1?utm_source=Simplify&ref=Simplify",
+      "date_posted": "15d",
+      "days_ago": 15,
+      "first_seen": "2026-12-26T19:51:54.338167",
+      "category": "software"
+    },
+    {
+      "company": "\u21b3",
+      "title": "Software Engineer New Grad",
+      "location": "Edinburgh, UK",
+      "url": "https://lbg.wd3.myworkdayjobs.com/Graduate_careers/job/Edinburgh/Software-Engineer-Graduate-Scheme--Edinburgh-_163366-1?utm_source=Simplify&ref=Simplify",
+      "date_posted": "15d",
+      "days_ago": 15,
+      "first_seen": "2026-12-26T19:51:54.338167",
+      "category": "software"
+    },
+    {
+      "company": "Lloyds Bank",
+      "title": "Software Engineer New Grad",
+      "location": "Halifax, UK",
+      "url": "https://lbg.wd3.myworkdayjobs.com/Graduate_careers/job/Halifax/Software-Engineer-Graduate-Scheme--Halifax-_163376-1?utm_source=Simplify&ref=Simplify",
+      "date_posted": "15d",
+      "days_ago": 15,
+      "first_seen": "2026-12-26T19:51:54.338167",
+      "category": "software"
+    },
+    {
+      "company": "Britebound",
+      "title": "Junior Software Engineer",
+      "location": "Boston, MA",
+      "url": "https://recruiting.ultipro.com/mas1013mhe/JobBoard/f6cd4db5-9f3a-41cd-ae27-64d67f74f069/OpportunityDetail?opportunityId=e9e6e33c-267e-461e-b3b3-5617c9ae8627&utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-26T19:51:54.338167",
+      "category": "software"
+    },
+    {
+      "company": "Huntington Ingalls Industries",
+      "title": "Early Career Software Engineer",
+      "location": "Annapolis Junction, MD",
+      "url": "https://jobs.hii-tsd.com/job/Annapolis-Junction,-MD-Early-Career-Software-Engineer-30877-Mary/1444226200/?ats=successfactors&utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-26T19:51:54.338167",
+      "category": "software"
+    },
     {
       "company": "Frost",
       "title": "Software Engineer 1 - Financial Crimes",
@@ -672,56 +732,6 @@
       "date_posted": "0d",
       "days_ago": 0,
       "first_seen": "2026-12-16T07:35:25.695008",
-      "category": "software"
-    },
-    {
-      "company": "\u21b3",
-      "title": "Software Engineer 1 - Session Replay - Product Engineering",
-      "location": "Vancouver, BC, Canada",
-      "url": "https://jobs.ashbyhq.com/amplitude/7b701a7d-c084-4688-9952-ae69981ab9bc/application?embed=true&utm_source=Simplify&ref=Simplify",
-      "date_posted": "1d",
-      "days_ago": 1,
-      "first_seen": "2026-12-15T12:23:04.871434",
-      "category": "software"
-    },
-    {
-      "company": "Amplitude",
-      "title": "Software Engineer 1 - Session Replay - Infrastructure",
-      "location": "Vancouver, BC, Canada",
-      "url": "https://jobs.ashbyhq.com/amplitude/6188144e-15cc-4044-aba8-6f5e9e33291f/application?embed=true&utm_source=Simplify&ref=Simplify",
-      "date_posted": "1d",
-      "days_ago": 1,
-      "first_seen": "2026-12-15T12:23:04.871434",
-      "category": "software"
-    },
-    {
-      "company": "Rocket Companies",
-      "title": "Software Engineer 1",
-      "location": "Detroit, MI",
-      "url": "https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Software-Engineer-I_R-083858?utm_source=Simplify&ref=Simplify",
-      "date_posted": "1d",
-      "days_ago": 1,
-      "first_seen": "2026-12-15T12:23:04.871434",
-      "category": "software"
-    },
-    {
-      "company": "Johns Hopkins Applied Physics Laboratory",
-      "title": "Quantum Software Engineer New Grad",
-      "location": "Laurel, MD",
-      "url": "https://careers.jhuapl.edu/jobs/61484?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify",
-      "date_posted": "0d",
-      "days_ago": 0,
-      "first_seen": "2026-12-15T12:23:04.871434",
-      "category": "software"
-    },
-    {
-      "company": "Capgemini",
-      "title": "Junior AI-Native Software Engineer",
-      "location": "NYCAtlanta, GA",
-      "url": "https://careers.capgemini.com/job/New-York-Junior-AI-Native-Software-Engineer/1466031033/?ats=successfactors&utm_source=Simplify&ref=Simplify",
-      "date_posted": "0d",
-      "days_ago": 0,
-      "first_seen": "2026-12-15T12:23:04.871434",
       "category": "software"
     }
   ]
