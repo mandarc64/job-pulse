@@ -89,56 +89,6 @@
       "days_ago": 0,
       "first_seen": "2026-12-21T22:48:13.304759",
       "category": "data"
-    },
-    {
-      "company": "Tyson Foods",
-      "title": "Data Engineer 1",
-      "location": "Springdale, AR",
-      "url": "https://tysonfoods.wd5.myworkdayjobs.com/TSN/job/Tyson-on-Thompson---Springdale-Arkansas/Data-Engineer-I_R0501358?utm_source=Simplify&ref=Simplify",
-      "date_posted": "1d",
-      "days_ago": 1,
-      "first_seen": "2026-12-18T20:15:38.420060",
-      "category": "data"
-    },
-    {
-      "company": "CoorsTek",
-      "title": "Data Engineer 1",
-      "location": "Golden, CO",
-      "url": "https://coorstek.wd1.myworkdayjobs.com/CoorsTekCareers/job/Golden-CO/Data-Engineer-I_R-114845?utm_source=Simplify&ref=Simplify",
-      "date_posted": "1d",
-      "days_ago": 1,
-      "first_seen": "2026-12-17T20:13:19.720090",
-      "category": "data"
-    },
-    {
-      "company": "PetSafe Brands",
-      "title": "Data Engineer 1",
-      "location": "Knoxville, TN",
-      "url": "https://radiosystemscorporation.wd501.myworkdayjobs.com/psbcareers/job/RSC-Knoxville/Data-Engineer-I_JR101119?utm_source=Simplify&ref=Simplify",
-      "date_posted": "1d",
-      "days_ago": 1,
-      "first_seen": "2026-12-17T20:13:19.720090",
-      "category": "data"
-    },
-    {
-      "company": "SDI Presence",
-      "title": "Junior Data Engineer",
-      "location": "United States",
-      "url": "https://jobs.jobvite.com/sdipresence/job/oQkeBfwJ?nl=1&nl=1&fr=false&utm_source=Simplify&ref=Simplify",
-      "date_posted": "0d",
-      "days_ago": 0,
-      "first_seen": "2026-12-17T20:13:19.720090",
-      "category": "data"
-    },
-    {
-      "company": "CLEAR",
-      "title": "Data Engineer 1",
-      "location": "NYC",
-      "url": "https://job-boards.greenhouse.io/clear/jobs/8486476?utm_source=Simplify&ref=Simplify",
-      "date_posted": "0d",
-      "days_ago": 0,
-      "first_seen": "2026-12-17T20:13:19.720090",
-      "category": "data"
     }
   ],
   "ai_ml": [
@@ -164,6 +114,46 @@
     }
   ],
   "software": [
+    {
+      "company": "Newtson Industries",
+      "title": "Founding Software Engineer",
+      "location": "SF",
+      "url": "https://jobs.ashbyhq.com/newtson/831eded6-d4f6-4e18-ae3c-d98cc0ca28d6/application?embed=true&utm_source=Simplify&ref=Simplify",
+      "date_posted": "18d",
+      "days_ago": 18,
+      "first_seen": "2026-12-29T00:23:14.121551",
+      "category": "software"
+    },
+    {
+      "company": "United Airlines",
+      "title": "Junior Full Stack Developer",
+      "location": "Chicago, IL",
+      "url": "https://united.wd108.myworkdayjobs.com/United_Airlines/job/WHQ---Corporate-Support-Center-Willis-Tower/Junior-Full-Stack-Developer_WHQ00027118-1?utm_source=Simplify&ref=Simplify",
+      "date_posted": "1d",
+      "days_ago": 1,
+      "first_seen": "2026-12-29T00:23:14.121551",
+      "category": "software"
+    },
+    {
+      "company": "Leonardo DRS",
+      "title": "Software Engineer 1/2 - Radar Software",
+      "location": "Germantown, MD",
+      "url": "https://careers.leonardodrs.com/job/Germantown-Software-Engineer-III-Radar-Software-MD-20876/1439248800/?ats=successfactors&utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-29T00:23:14.121551",
+      "category": "software"
+    },
+    {
+      "company": "United Airlines",
+      "title": "Junior Full Stack Developer",
+      "location": "Chicago, IL",
+      "url": "https://careers.united.com/us/en/job/WHQ00027118?utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-29T00:23:14.121551",
+      "category": "software"
+    },
     {
       "company": "College Board",
       "title": "Software Engineer 1 New Grad",
@@ -462,76 +452,6 @@
       "date_posted": "0d",
       "days_ago": 0,
       "first_seen": "2026-12-19T19:28:07.655311",
-      "category": "software"
-    },
-    {
-      "company": "Amentum",
-      "title": "Software Engineer 1",
-      "location": "Hanover, MD",
-      "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-MD-Hanover/Software-Engineer-1_R0178796-1?utm_source=Simplify&ref=Simplify",
-      "date_posted": "1d",
-      "days_ago": 1,
-      "first_seen": "2026-12-18T20:15:38.420060",
-      "category": "software"
-    },
-    {
-      "company": "InstaLILY",
-      "title": "Software Engineer 1",
-      "location": "Toronto, ON, Canada",
-      "url": "https://job-boards.greenhouse.io/instalilyai/jobs/4421635009?utm_source=Simplify&ref=Simplify",
-      "date_posted": "0d",
-      "days_ago": 0,
-      "first_seen": "2026-12-18T20:15:38.420060",
-      "category": "software"
-    },
-    {
-      "company": "\u21b3",
-      "title": "Junior Embedded Software Engineer - IoT",
-      "location": "Dartford, UK",
-      "url": "https://helvarhelvarc-690395.careers.hibob.com/jobs/5d93b607-224f-4dcf-b471-62d71c0a33e6?utm_source=Simplify&ref=Simplify",
-      "date_posted": "0d",
-      "days_ago": 0,
-      "first_seen": "2026-12-17T20:13:19.720090",
-      "category": "software"
-    },
-    {
-      "company": "Helvar",
-      "title": "Junior Embedded Software Engineer - IoT",
-      "location": "Dartford, UK",
-      "url": "https://helvarhelvarc-690395.careers.hibob.com/jobs/70bf68a9-df8b-4385-8c27-b8765507b66b?utm_source=Simplify&ref=Simplify",
-      "date_posted": "0d",
-      "days_ago": 0,
-      "first_seen": "2026-12-17T20:13:19.720090",
-      "category": "software"
-    },
-    {
-      "company": "Republic Services",
-      "title": "Full Stack Engineer 1",
-      "location": "Remote in USA",
-      "url": "https://republic.wd5.myworkdayjobs.com/Republic/job/Remote---USA/Full-Stack-Engineer-I_R-190283?utm_source=Simplify&ref=Simplify",
-      "date_posted": "1d",
-      "days_ago": 1,
-      "first_seen": "2026-12-17T20:13:19.720090",
-      "category": "software"
-    },
-    {
-      "company": "Ciena",
-      "title": "Software Engineer New Grad",
-      "location": "Edinburgh, UK",
-      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/UK--Edinburgh---19A-Canning-St/Software-Engineer---New-Grad--UK-_R032270?utm_source=Simplify&ref=Simplify",
-      "date_posted": "0d",
-      "days_ago": 0,
-      "first_seen": "2026-12-17T20:13:19.720090",
-      "category": "software"
-    },
-    {
-      "company": "Gauntlet Networks",
-      "title": "Software Engineer \u2013 Early Career",
-      "location": "5 locationsSFLARemote in USANYCRemote in Canada",
-      "url": "https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565/apply?utm_source=Simplify&ref=Simplify",
-      "date_posted": "0d",
-      "days_ago": 0,
-      "first_seen": "2026-12-17T20:13:19.720090",
       "category": "software"
     }
   ]
