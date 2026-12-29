@@ -1,6 +1,46 @@
 {
   "data": [
     {
+      "company": "\u21b3",
+      "title": "Data Science Analyst New Grad - Audit AI & Analytics",
+      "location": "Toronto, ON, Canada",
+      "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--New-or-Recent-Graduate-Opportunity--Immediate-Start-Date_R260035130-1?utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-29T21:58:44.309906",
+      "category": "data"
+    },
+    {
+      "company": "\u21b3",
+      "title": "Data Science Analyst New Grad - Audit AI & Analytics",
+      "location": "Toronto, ON, Canada",
+      "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--New-or-Recent-Graduate-Opportunity--Immediate-Start-Date---1-year-Contract_R260035132?utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-29T21:58:44.309906",
+      "category": "data"
+    },
+    {
+      "company": "\u21b3",
+      "title": "Data Science Analyst New Grad - Audit AI & Analytics",
+      "location": "Toronto, ON, Canada",
+      "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--New-or-Recent-Graduate-Opportunity--Immediate-Start-Date_R260035130?utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-29T21:58:44.309906",
+      "category": "data"
+    },
+    {
+      "company": "Bank of Montreal",
+      "title": "Data Science Analyst New Grad - Audit AI & Analytics",
+      "location": "Toronto, ON, Canada",
+      "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--New-or-Recent-Graduate-Opportunity--Immediate-Start-Date---1-year-Contract_R260035132-1?utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-29T21:58:44.309906",
+      "category": "data"
+    },
+    {
       "company": "Evri",
       "title": "Operations Intelligence Data Analyst New Grad - Operations Intelligence",
       "location": "Morley, UK",
@@ -93,6 +133,16 @@
   ],
   "ai_ml": [
     {
+      "company": "General Atomics",
+      "title": "Machine Learning Engineer 1",
+      "location": "Poway, CA",
+      "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5236877&utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-29T21:58:44.309906",
+      "category": "ai_ml"
+    },
+    {
       "company": "Cognitiv",
       "title": "Machine Learning Engineer New Grad - Features",
       "location": "San Mateo, CA",
@@ -114,6 +164,36 @@
     }
   ],
   "software": [
+    {
+      "company": "Symbotic",
+      "title": "Software Engineer New Grad - Platform",
+      "location": "Wilmington, MA",
+      "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer---Platform_R8826?utm_source=Simplify&ref=Simplify",
+      "date_posted": "8d",
+      "days_ago": 8,
+      "first_seen": "2026-12-29T21:58:44.309906",
+      "category": "software"
+    },
+    {
+      "company": "\u21b3",
+      "title": "Software Engineer 1",
+      "location": "Fort Wayne, IN",
+      "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=308277&utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-29T21:58:44.309906",
+      "category": "software"
+    },
+    {
+      "company": "BAE Systems",
+      "title": "Software Engineer 1",
+      "location": "Wayne, NJ",
+      "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=305466&utm_source=Simplify&ref=Simplify",
+      "date_posted": "0d",
+      "days_ago": 0,
+      "first_seen": "2026-12-29T21:58:44.309906",
+      "category": "software"
+    },
     {
       "company": "Newtson Industries",
       "title": "Founding Software Engineer",
