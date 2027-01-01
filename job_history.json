@@ -129,26 +129,6 @@
       "days_ago": 0,
       "first_seen": "2026-12-22T21:12:15.253852",
       "category": "data"
-    },
-    {
-      "company": "Royal Bank of Canada",
-      "title": "Data Engineer New Grad",
-      "location": "Toronto, ON, Canada",
-      "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Data-Engineer---New-Grad_R-0000195391?utm_source=Simplify&ref=Simplify",
-      "date_posted": "0d",
-      "days_ago": 0,
-      "first_seen": "2026-12-21T22:48:13.304759",
-      "category": "data"
-    },
-    {
-      "company": "State of Georgia",
-      "title": "Data Engineer 1",
-      "location": "Atlanta, GA",
-      "url": "https://georgia.wd5.myworkdayjobs.com/TGC/job/Atlanta/Data-Engineer-I_JR0000009528?utm_source=Simplify&ref=Simplify",
-      "date_posted": "0d",
-      "days_ago": 0,
-      "first_seen": "2026-12-21T22:48:13.304759",
-      "category": "data"
     }
   ],
   "ai_ml": [
@@ -171,19 +151,19 @@
       "days_ago": 0,
       "first_seen": "2026-12-23T20:59:40.786237",
       "category": "ai_ml"
-    },
-    {
-      "company": "Royal Bank of Canada",
-      "title": "Machine Learning Software Engineer New Grad",
-      "location": "Montreal, QC, Canada",
-      "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/MONTRAL-Quebec-Canada/Machine-Learning-Software-Engineer---New-Grad_R-0000195033?utm_source=Simplify&ref=Simplify",
-      "date_posted": "0d",
-      "days_ago": 0,
-      "first_seen": "2026-12-21T22:48:13.304759",
-      "category": "ai_ml"
     }
   ],
   "software": [
+    {
+      "company": "NetJets",
+      "title": "Software Engineer New Grad",
+      "location": "Columbus, OH",
+      "url": "https://netjets.jobs.hr.cloud.sap/job/Columbus-New-Grad-Software-Engineer-Interview-Day-OH-43219/1386337600/?ats=successfactors&utm_source=Simplify&ref=Simplify",
+      "date_posted": "17d",
+      "days_ago": 17,
+      "first_seen": "2027-01-01T21:54:59.660194",
+      "category": "software"
+    },
     {
       "company": "Achievers",
       "title": "Junior Software Engineer",
@@ -482,36 +462,6 @@
       "date_posted": "0d",
       "days_ago": 0,
       "first_seen": "2026-12-22T21:12:15.253852",
-      "category": "software"
-    },
-    {
-      "company": "RTX",
-      "title": "Software Engineer New Grad",
-      "location": "Annapolis, MD",
-      "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MD-ANNAPOLIS-906--2551-Riva-Rd--BLDG-906/Software-Engineer-New-Grad--Onsite-_01894343?utm_source=Simplify&ref=Simplify",
-      "date_posted": "0d",
-      "days_ago": 0,
-      "first_seen": "2026-12-21T22:48:13.304759",
-      "category": "software"
-    },
-    {
-      "company": "tastytrade",
-      "title": "Junior Software Engineer",
-      "location": "Chicago, IL",
-      "url": "https://job-boards.greenhouse.io/tastytrade/jobs/6303681004?utm_source=Simplify&ref=Simplify",
-      "date_posted": "0d",
-      "days_ago": 0,
-      "first_seen": "2026-12-21T22:48:13.304759",
-      "category": "software"
-    },
-    {
-      "company": "Tastylive",
-      "title": "Junior Software Engineer",
-      "location": "Chicago, IL",
-      "url": "https://job-boards.greenhouse.io/tastylive/jobs/6303684004?utm_source=Simplify&ref=Simplify",
-      "date_posted": "0d",
-      "days_ago": 0,
-      "first_seen": "2026-12-21T22:48:13.304759",
       "category": "software"
     }
   ]
